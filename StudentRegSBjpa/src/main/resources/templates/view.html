@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+
+
+    <h2>Product Details</h2>
+
+    <table border="1" cellpadding="10">
+
+        <tr>
+            <th>Student ID</th>
+            <th>Student Name</th>
+            <th>Marks</th>
+            <th>Age</th>
+        </tr>
+
+        <tr th:each="s : ${students}">
+
+            <td th:text="${s.id}"></td>
+
+            <td th:text="${s.name}"></td>
+
+            <td th:text="${s.marks}"></td>
+
+            <td th:text="${s.age}"></td>
+
+        </tr>
+
+    </table>
+
+    <br>
+
+    <a href="/">Register New Student</a>
+
+
+
+</body>
+</html>

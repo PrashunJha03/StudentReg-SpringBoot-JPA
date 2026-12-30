@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <title>Search Student</title>
+</head>
+
+<body>
+
+    <h2>Search Student By ID</h2>
+
+    <form action="/search" method="post">
+
+        Enter Student ID:
+        <input type="number" name="id" required>
+
+        <button type="submit">Search</button>
+
+    </form>
+
+    <h3 th:text="${msg}"></h3>
+
+    <div th:if="${student != null}">
+
+        <p>ID: <span th:text="${student.id}"></span></p>
+
+        <p>Name: <span th:text="${student.name}"></span></p>
+
+        <p>Age: <span th:text="${student.age}"></span></p>
+
+        <p>Marks: <span th:text="${student.marks}"></span></p>
+
+    </div>
+
+    <br>
+
+    <a href="/save">Back</a>
+
+</body>
+</html>

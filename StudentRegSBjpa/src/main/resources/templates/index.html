@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Student Registration Page</title>
+</head>
+<body>
+
+
+    <h2>Student Registration</h2>
+
+    <form action="/save" method="post">
+
+        Student Name :
+        <input type="text" name="name" required>
+        <br><br>
+
+        Student Marks :
+        <input type="number" name="marks" step="0.01" required>
+        <br><br>
+
+        Age :
+        <input type="number" name="age" required>
+        <br><br>
+
+        <input type="submit" value="Register">
+
+    </form>
+
+    <br>
+
+	<a href="/search">Search Student</a>
+	<br><br>
+    <a href="/view">View All Students</a>
+
+
+</body>
+</html>
